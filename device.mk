@@ -39,3 +39,4 @@ $(call inherit-product, vendor/xiaomi/chopin/chopin-vendor.mk)
 
 
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+$(call inherit-product-if-exists, vendor/xiaomi/chopin-miuicamera/miuicamera.mk)
