@@ -1,0 +1,19 @@
+# Fingerprint
+persist.vendor.fingerprint.sensor_location=1080|990|145|local:0
+
+# SKU properties
+ro.product.property_source_order=odm,vendor,product,system
+import /vendor/${ro.boot.product.hardware.sku}.build.prop
+
+# Ultrasonic Proximity
+ro.vendor.sensors.el_proximity=true
+persist.vendor.sensors.elliptic=1
+
+# Reduce MDP and TRS log spam
+persist.vendor.mdp.log.enable=0
+debug.mdpcomp.logs=0
+vendor.debug.trs.log=0
+log.tag.MDP=E
+log.tag.TRS=E
+
+

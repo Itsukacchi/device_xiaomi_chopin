@@ -1,0 +1,18 @@
+# SoC information
+ro.soc.manufacturer=MediaTek
+ro.soc.model=MediaTek Dimensity 1100
+
+# Infinity x flag
+# Add these as system properties (in system.prop file), You may use utilities as libinit if configuring for unified devices
+ro.product.marketname=Poco X3 GT
+ro.infinity.soc=MediaTek Dimensity 1100
+ro.infinity.camera=64MP + 8MP + 2MP
+
+# SurfaceFlinger & Refresh Rate Tuning
+ro.surface_flinger.use_content_detection_for_refresh_rate=true
+ro.surface_flinger.set_idle_timer_ms=80
+ro.surface_flinger.set_touch_timer_ms=200
+ro.surface_flinger.set_display_power_timer_ms=1000
+ro.surface_flinger.enable_frame_rate_override=true
+ro.surface_flinger.supports_background_blur=1
+debug.sf.enable_gl_backpressure=1
